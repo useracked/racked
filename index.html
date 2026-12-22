@@ -32,9 +32,9 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <div class="wrap nav-row">
+  <div class="nav-pill glass glass-dark">
     <a class="brand" href="#top" aria-label="Racked home">
-      <img src="assets/img/favicon.svg" alt="" width="28" height="28">
+      <img src="assets/img/favicon.svg" alt="" width="26" height="26">
       <span>Racked</span>
     </a>
     <nav class="nav-links" aria-label="Sections">
@@ -45,59 +45,64 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">Questions</a>
     </nav>
-    <a class="btn btn-dark btn-sm" data-demo href="#contact">Book a demo</a>
+    <a class="btn btn-white btn-sm" data-demo href="#contact">Book a demo</a>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- Hero -->
+  <!-- Hero: a dark stage with the app under glass -->
   <section class="hero" id="top">
-    <div class="wrap hero-copy">
-      <h1>Run your gym or studio <br class="wide-only">from the front desk.</h1>
-      <p class="lede">Members, renewals, payments, money owed, personal training, classes and the store, in your web browser. Everyone on your team signs in as themselves, on the desk PC, a tablet at the door or their own phone. Nothing to install.</p>
-      <div class="actions">
-        <a class="btn btn-accent" data-demo href="#contact">Book a free demo</a>
-        <a class="btn btn-light" href="#tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the 1-minute tour</a>
+    <div class="stage-dark hero-stage">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Run your gym or studio from the front desk.</h1>
+          <p class="lede">Members, renewals, payments, money owed, personal training, classes and the store, in your web browser. Everyone on your team signs in as themselves, on the desk PC, a tablet at the door or their own phone. Nothing to install.</p>
+          <div class="actions">
+            <a class="btn btn-white" data-demo href="#contact">Book a free demo</a>
+            <a class="btn btn-glass glass" href="#tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the 1-minute tour</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-window glass">
+            <video data-autoplay muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" width="1280" height="800" aria-label="Racked at the front desk: a member is checked in, a WhatsApp reminder goes out, a payment is taken, and the month's figures count up">
+              <source data-src="assets/video/hero.mp4" type="video/mp4">
+              <source data-src="assets/video/hero.webm" type="video/webm">
+            </video>
+          </div>
+          <div class="float f1 glass glass-dark" aria-hidden="true"><span class="float-ico">✓</span><span><b>Nimal Perera checked in</b><small>6:42 am · Annual membership</small></span></div>
+          <div class="float f2 glass glass-dark" aria-hidden="true"><span class="float-ico float-pay">Rs</span><span><b>Rs. 28,500 received</b><small>Cash · receipt 1042</small></span></div>
+          <div class="float f3 glass glass-dark" aria-hidden="true"><span class="float-ico float-wa">✆</span><span><b>Renewal reminder sent</b><small>WhatsApp · 3 more due this week</small></span></div>
+        </div>
       </div>
-      <div class="made-for">
-        <p>Made for</p>
-        <ul>
-          <li>Gyms</li>
-          <li>Zumba &amp; dance studios</li>
-          <li>HIIT &amp; bootcamps</li>
-          <li>Yoga &amp; Pilates</li>
-          <li>Martial arts</li>
-          <li>Personal training studios</li>
-        </ul>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="frame frame-hero" data-rise>
-        <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Racked · Demo Fitness</span></div>
-        <video data-autoplay muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" width="1280" height="800" aria-label="Racked at the front desk: a member is checked in, a WhatsApp reminder goes out, a payment is taken, and the month's figures count up">
-          <source data-src="assets/video/hero.mp4" type="video/mp4">
-          <source data-src="assets/video/hero.webm" type="video/webm">
-        </video>
-      </div>
+      <ul class="wrap hero-facts" aria-label="At a glance">
+        <li><b>Nothing to install</b>Runs in the browser</li>
+        <li><b>A sign-in for everyone</b>Owner, desk and trainers</li>
+        <li><b>Wi-Fi or mobile data</b>A hotspot is enough</li>
+        <li><b>WhatsApp reminders</b>Written for you, one click</li>
+        <li><b>Unlimited members</b>On every plan</li>
+      </ul>
     </div>
   </section>
 
-  <!-- Facts strip -->
-  <section class="facts" aria-label="At a glance">
-    <ul class="wrap facts-row">
-      <li><b>Nothing</b> to install or update</li>
-      <li><b>A sign-in</b> for every staff member</li>
-      <li><b>Wi-Fi</b> or mobile data</li>
-      <li><b>WhatsApp</b> reminders in one click</li>
-      <li><b>Unlimited</b> members on every plan</li>
-    </ul>
+  <section class="made-for" aria-label="Made for">
+    <div class="wrap">
+      <p>Made for</p>
+      <ul>
+        <li>Gyms</li>
+        <li>Zumba &amp; dance studios</li>
+        <li>HIIT &amp; bootcamps</li>
+        <li>Yoga &amp; Pilates</li>
+        <li>Martial arts</li>
+        <li>Personal training studios</li>
+      </ul>
+    </div>
   </section>
 
   <!-- A day at the desk: tabs -->
   <section class="section" id="day">
     <div class="wrap">
-      <div class="head" data-rise>
+      <div class="head head-center" data-rise>
         <p class="eyebrow">How it works</p>
         <h2>A day at the desk. <span>From the first check-in to the owner’s evening look at the numbers.</span></h2>
       </div>
@@ -136,7 +141,6 @@
         </div>
         <div class="tab-panel" id="p-day" role="tabpanel" aria-labelledby="t-checkin">
           <div class="frame">
-            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
             <div class="tab-imgs">
               <img class="is-on" data-key="check-ins" src="assets/img/check-ins-1600.webp" srcset="assets/img/check-ins-800.webp 800w, assets/img/check-ins-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="The check-ins list at the desk" width="1600" height="1000">
               <img data-key="registrations-new" src="assets/img/registrations-new-1600.webp" srcset="assets/img/registrations-new-800.webp 800w, assets/img/registrations-new-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="The four-step new registration form" width="1600" height="1000" loading="lazy">
@@ -162,8 +166,8 @@
         </div>
         <div class="features-nav">
           <p class="features-count" aria-hidden="true"><span data-feature-index>01</span> / 08</p>
-          <button class="round-btn" type="button" data-feature-prev aria-label="Previous feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
-          <button class="round-btn" type="button" data-feature-next aria-label="Next feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+          <button class="round-btn glass glass-light" type="button" data-feature-prev aria-label="Previous feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+          <button class="round-btn glass glass-light" type="button" data-feature-next aria-label="Next feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
         </div>
       </div>
       <div class="track" aria-roledescription="carousel" aria-label="Features">
@@ -271,20 +275,20 @@
     </div>
   </section>
 
-  <!-- Online: what being a web app means -->
-  <!-- Devices -->
+  <!-- AI -->
   <section class="section" id="ai">
     <div class="wrap">
-      <div class="head" data-rise>
-        <p class="eyebrow">AI <span class="soon">Coming soon</span></p>
+      <div class="stage-dark ai-stage">
+      <div class="head head-dark" data-rise>
+        <p class="eyebrow">AI <span class="soon glass glass-dark">Coming soon</span></p>
         <h2>Ask your gym anything. <span>An assistant built into Racked, and a way to connect the AI agent you already use.</span></h2>
       </div>
       <div class="ai-grid">
-        <article class="ai-card" data-rise>
+        <article class="ai-card glass glass-dark" data-rise>
           <div class="ai-media">
             <div class="chat">
               <p class="chat-q">Who owes us more than Rs. 20,000?</p>
-              <div class="chat-a">
+              <div class="chat-a glass glass-light">
                 <p><strong>4 members owe Rs. 113,000 between them.</strong></p>
                 <ul>
                   <li><span>Sahan Jayasinghe</span><b>Rs. 28,500</b></li>
@@ -301,11 +305,11 @@
             <p>Ask in plain words: who hasn’t come in for a month, how December compares with November, which classes are filling up. Answers come from your own records, and Racked can draft the WhatsApp message for you.</p>
           </div>
         </article>
-        <article class="ai-card" data-rise>
+        <article class="ai-card glass glass-dark" data-rise>
           <div class="ai-media ai-mcp">
             <div class="mcp">
               <div class="mcp-row">
-                <span class="mcp-chip">Claude</span><span class="mcp-chip">ChatGPT</span><span class="mcp-chip">Your own agent</span>
+                <span class="mcp-chip glass glass-dark">Claude</span><span class="mcp-chip glass glass-dark">ChatGPT</span><span class="mcp-chip glass glass-dark">Your own agent</span>
               </div>
               <div class="mcp-link" aria-hidden="true"><i></i><em>MCP</em><i></i></div>
               <div class="mcp-hub"><img src="assets/img/favicon.svg" alt="" width="28" height="28"><span>Racked</span></div>
@@ -320,13 +324,14 @@
           </div>
         </article>
       </div>
+      </div>
     </div>
   </section>
 
-  <section class="section section-tint" id="devices">
+  <section class="section" id="devices">
     <div class="wrap">
-      <div class="dark" data-rise>
-        <div class="head head-dark">
+      <div class="stage-light" data-rise>
+        <div class="head head-center">
           <p class="eyebrow">Door &amp; phones</p>
           <h2>Beyond the desk. <span>Any tablet becomes a check-in point. Instructors sell and run their classes from their own phones.</span></h2>
         </div>
@@ -354,7 +359,6 @@
     </div>
   </section>
 
-  <!-- Trust -->
   <!-- Tour -->
   <section class="section section-tint" id="tour">
     <div class="wrap">
@@ -367,7 +371,7 @@
           <source data-src="assets/video/walkthrough.mp4" type="video/mp4">
           <source data-src="assets/video/walkthrough.webm" type="video/webm">
         </video>
-        <button class="tour-play" type="button" aria-label="Play the one-minute tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg></button>
+        <button class="tour-play glass glass-dark" type="button" aria-label="Play the one-minute tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg></button>
       </div>
     </div>
   </section>
@@ -378,7 +382,7 @@
       <div class="head head-center" data-rise>
         <p class="eyebrow">Pricing</p>
         <h2>Simple prices, in rupees. <span>Every plan has every feature. From one person running the whole studio to a team of 25.</span></h2>
-        <div class="billing" role="group" aria-label="Billing period">
+        <div class="billing glass glass-light" role="group" aria-label="Billing period">
           <button type="button" class="is-on" data-billing="monthly" aria-pressed="true">Monthly</button>
           <button type="button" data-billing="yearly" aria-pressed="false">Yearly <em>2 months free</em></button>
         </div>
@@ -401,13 +405,13 @@
           <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A video call to get you started</li><li>WhatsApp and email support</li></ul>
         </article>
-        <article class="plan plan-hot">
-          <p class="plan-flag">Most popular</p>
+        <article class="plan plan-hot stage-dark">
+          <p class="plan-flag glass glass-dark">Most popular</p>
           <h3>Studio</h3>
           <p class="plan-for">Up to 10 staff accounts</p>
           <p class="price"><small>Rs.</small> <span class="amount" data-monthly="7,900" data-yearly="6,583">7,900</span> <small>/ month</small></p>
           <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 79,000 billed yearly">Billed monthly</p>
-          <a class="btn btn-accent btn-block" data-demo href="#contact">Book a demo</a>
+          <a class="btn btn-white btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A staff training session</li><li>Priority WhatsApp support</li></ul>
         </article>
         <article class="plan">
@@ -449,7 +453,7 @@
   <!-- Contact -->
   <section class="section" id="contact">
     <div class="wrap">
-      <div class="cta" data-rise>
+      <div class="cta stage-dark" data-rise>
         <div>
           <h2>See Racked with your own plans and prices.</h2>
           <p>A 20-minute demo, set up the way your staff would use it. Then try Racked free for a month.</p>

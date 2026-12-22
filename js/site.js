@@ -28,11 +28,23 @@
   const year = $('[data-year]')
   if (year) year.textContent = String(new Date().getFullYear())
 
-  // ---- The nav gets a hairline once the page moves. ----
+  // ---- Past the hero, the nav's glass deepens. ----
   const nav = $('.nav')
-  const onScroll = () => nav.classList.toggle('is-scrolled', scrollY > 8)
+  const hero = $('.hero')
+  const onScroll = () => nav.classList.toggle('is-scrolled', scrollY > (hero ? hero.offsetHeight - 70 : 8))
   onScroll()
   addEventListener('scroll', onScroll, { passive: true })
+
+  // ---- Glass catches the light where the pointer is. ----
+  if (!reduceMotion && matchMedia('(hover: hover)').matches) {
+    addEventListener('pointermove', (e) => {
+      const g = e.target.closest && e.target.closest('.glass')
+      if (!g) return
+      const r = g.getBoundingClientRect()
+      g.style.setProperty('--mx', `${((e.clientX - r.left) / r.width) * 100}%`)
+      g.style.setProperty('--my', `${((e.clientY - r.top) / r.height) * 100}%`)
+    }, { passive: true })
+  }
 
   // ---- Sections rise in once as they arrive. ----
   const rise = new IntersectionObserver(
