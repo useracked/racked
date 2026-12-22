@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Racked · Online software for gyms and fitness studios, made in Sri Lanka</title>
+  <meta name="description" content="Online management software for gyms, Zumba and dance studios, HIIT and bootcamp classes, yoga and Pilates, and martial arts, made in Sri Lanka. Members, renewals, payments, money owed, personal training, classes and the store in your browser, with a sign-in for every staff member, a door check-in tablet and a phone page for instructors.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Racked · Run your gym or studio from the front desk">
+  <meta property="og:description" content="Online software for gyms and fitness studios: members, renewals, payments, money owed, classes, PT and the store. Nothing to install.">
+  <meta property="og:image" content="https://useracked.github.io/racked/assets/img/og.png">
+  <meta property="og:url" content="https://useracked.github.io/racked/">
+  <link rel="canonical" href="https://useracked.github.io/racked/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/site.js" defer></script>
+</head>
+<!--
+  Contact details for every "Book a demo" and email link. Fill these in:
+    data-whatsapp: the number in international form, digits only (e.g. 9477xxxxxxx)
+    data-email:    the address for enquiries
+  Until they are set, the buttons scroll to the contact section.
+-->
+<body data-whatsapp="94772016118" data-email="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Racked home">
+      <img src="assets/img/favicon.svg" alt="" width="28" height="28">
+      <span>Racked</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#day">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#ai">AI</a>
+      <a href="#devices">Door &amp; phones</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-dark btn-sm" data-demo href="#contact">Book a demo</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-copy">
+      <h1>Run your gym or studio <br class="wide-only">from the front desk.</h1>
+      <p class="lede">Members, renewals, payments, money owed, personal training, classes and the store, in your web browser. Everyone on your team signs in as themselves, on the desk PC, a tablet at the door or their own phone. Nothing to install.</p>
+      <div class="actions">
+        <a class="btn btn-accent" data-demo href="#contact">Book a free demo</a>
+        <a class="btn btn-light" href="#tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the 1-minute tour</a>
+      </div>
+      <div class="made-for">
+        <p>Made for</p>
+        <ul>
+          <li>Gyms</li>
+          <li>Zumba &amp; dance studios</li>
+          <li>HIIT &amp; bootcamps</li>
+          <li>Yoga &amp; Pilates</li>
+          <li>Martial arts</li>
+          <li>Personal training studios</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="frame frame-hero" data-rise>
+        <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Racked · Demo Fitness</span></div>
+        <video data-autoplay muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" width="1280" height="800" aria-label="Racked at the front desk: a member is checked in, a WhatsApp reminder goes out, a payment is taken, and the month's figures count up">
+          <source data-src="assets/video/hero.mp4" type="video/mp4">
+          <source data-src="assets/video/hero.webm" type="video/webm">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facts strip -->
+  <section class="facts" aria-label="At a glance">
+    <ul class="wrap facts-row">
+      <li><b>Nothing</b> to install or update</li>
+      <li><b>A sign-in</b> for every staff member</li>
+      <li><b>Wi-Fi</b> or mobile data</li>
+      <li><b>WhatsApp</b> reminders in one click</li>
+      <li><b>Unlimited</b> members on every plan</li>
+    </ul>
+  </section>
+
+  <!-- A day at the desk: tabs -->
+  <section class="section" id="day">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <p class="eyebrow">How it works</p>
+        <h2>A day at the desk. <span>From the first check-in to the owner’s evening look at the numbers.</span></h2>
+      </div>
+      <div class="tabs" data-tabs data-rise>
+        <div class="tab-list" role="tablist" aria-label="A day at the desk">
+          <button class="tab" role="tab" id="t-checkin" aria-controls="p-day" aria-selected="true" data-img="check-ins">
+            <span class="tab-time">6:42 am</span><span class="tab-title">Check members in</span>
+            <span class="tab-text">Members check in on the door tablet, or at the desk by name, phone or NIC. If someone who owes money comes in, the desk is told within seconds.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+          <button class="tab" role="tab" id="t-register" aria-controls="p-day" aria-selected="false" data-img="registrations-new">
+            <span class="tab-time">11:00 am</span><span class="tab-title">Sign up a new member</span>
+            <span class="tab-text">Plan, who’s joining, what they paid, check. Couples and families share one membership.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+          <button class="tab" role="tab" id="t-pay" aria-controls="p-day" aria-selected="false" data-img="payments">
+            <span class="tab-time">1:15 pm</span><span class="tab-title">Take payments</span>
+            <span class="tab-text">Cash, card or bank transfer, in full or in parts. Numbered receipts that never repeat.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+          <button class="tab" role="tab" id="t-owed" aria-controls="p-day" aria-selected="false" data-img="owed">
+            <span class="tab-time">3:00 pm</span><span class="tab-title">Chase money owed</span>
+            <span class="tab-text">One list of who owes for what, with the WhatsApp reminder already written.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+          <button class="tab" role="tab" id="t-renew" aria-controls="p-day" aria-selected="false" data-img="expiring">
+            <span class="tab-time">6:00 pm</span><span class="tab-title">Renewals due</span>
+            <span class="tab-text">Everyone whose membership ends soon. One click opens WhatsApp with the reminder typed in, and Racked marks who’s been messaged.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+          <button class="tab" role="tab" id="t-month" aria-controls="p-day" aria-selected="false" data-img="dashboard">
+            <span class="tab-time">9:30 pm</span><span class="tab-title">Check the month from home</span>
+            <span class="tab-text">The owner signs in from their phone or laptop: income by method, active members and renewals, against last month.</span>
+            <span class="tab-bar"><i></i></span>
+          </button>
+        </div>
+        <div class="tab-panel" id="p-day" role="tabpanel" aria-labelledby="t-checkin">
+          <div class="frame">
+            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="tab-imgs">
+              <img class="is-on" data-key="check-ins" src="assets/img/check-ins-1600.webp" srcset="assets/img/check-ins-800.webp 800w, assets/img/check-ins-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="The check-ins list at the desk" width="1600" height="1000">
+              <img data-key="registrations-new" src="assets/img/registrations-new-1600.webp" srcset="assets/img/registrations-new-800.webp 800w, assets/img/registrations-new-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="The four-step new registration form" width="1600" height="1000" loading="lazy">
+              <img data-key="payments" src="assets/img/payments-1600.webp" srcset="assets/img/payments-800.webp 800w, assets/img/payments-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="Payments, with totals by cash, card and bank transfer" width="1600" height="1000" loading="lazy">
+              <img data-key="owed" src="assets/img/owed-1600.webp" srcset="assets/img/owed-800.webp 800w, assets/img/owed-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="Members who still owe money, with WhatsApp and Take payment buttons" width="1600" height="1000" loading="lazy">
+              <img data-key="expiring" src="assets/img/expiring-1600.webp" srcset="assets/img/expiring-800.webp 800w, assets/img/expiring-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="Memberships ending soon" width="1600" height="1000" loading="lazy">
+              <img data-key="dashboard" src="assets/img/dashboard-1600.webp" srcset="assets/img/dashboard-800.webp 800w, assets/img/dashboard-1600.webp 1600w" sizes="(min-width: 1000px) 760px, 94vw" alt="The owner's dashboard: income, active members and registrations" width="1600" height="1000" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features: cards -->
+  <section class="features" id="features" data-features>
+    <div class="features-stage">
+    <div class="features-pin">
+      <div class="wrap features-head">
+        <div>
+          <p class="eyebrow">Features</p>
+          <h2>Everything the desk does.</h2>
+        </div>
+        <div class="features-nav">
+          <p class="features-count" aria-hidden="true"><span data-feature-index>01</span> / 08</p>
+          <button class="round-btn" type="button" data-feature-prev aria-label="Previous feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+          <button class="round-btn" type="button" data-feature-next aria-label="Next feature"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+        </div>
+      </div>
+      <div class="track" aria-roledescription="carousel" aria-label="Features">
+        <article class="panel" aria-roledescription="slide" aria-label="1 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">01</p>
+            <h3>Members <span>&amp; memberships</span></h3>
+            <p>Any length you sell, with joining fees. Duplicates are found and merged with their history.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-members-1200.webp" srcset="assets/img/feature-members-680.webp 680w, assets/img/feature-members-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="The members list" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="2 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">02</p>
+            <h3>Payments <span>&amp; receipts</span></h3>
+            <p>Cash, card or bank transfer, in full or in parts. Numbered receipts, printed or sent on WhatsApp.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-payments-1200.webp" srcset="assets/img/feature-payments-680.webp 680w, assets/img/feature-payments-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="Payments with totals by cash and card" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="3 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">03</p>
+            <h3>Money <span>owed</span></h3>
+            <p>Memberships, personal training, classes and store credit in one list. Remind on WhatsApp, take the payment, watch the total fall.</p>
+          </div>
+          <div class="panel-media">
+            <video data-autoplay muted loop playsinline preload="none" poster="assets/video/owed-poster.webp" width="1280" height="800" aria-label="Sending a WhatsApp reminder and taking a payment from the money owed list">
+              <source data-src="assets/video/owed.mp4" type="video/mp4">
+              <source data-src="assets/video/owed.webm" type="video/webm">
+            </video>
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="4 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">04</p>
+            <h3>Personal <span>training</span></h3>
+            <p>Packages with each trainer. Sessions left, no-shows, expiry and commission, worked out for you.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-personal-training-1200.webp" srcset="assets/img/feature-personal-training-680.webp 680w, assets/img/feature-personal-training-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="Personal training clients with sessions left" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="5 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">05</p>
+            <h3>Classes <span>&amp; calendar</span></h3>
+            <p>Zumba, HIIT or any class you run, every week. Enrolments, attendance and each day’s takings on one calendar.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-calendar-1200.webp" srcset="assets/img/feature-calendar-680.webp 680w, assets/img/feature-calendar-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="The calendar with Zumba and HIIT classes, takings and check-ins" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="6 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">06</p>
+            <h3>Store <span>&amp; credit</span></h3>
+            <p>Drinks and supplements with stock that counts itself down. Sell on credit and collect later.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-store-1200.webp" srcset="assets/img/feature-store-680.webp 680w, assets/img/feature-store-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="Store products with stock and cost prices" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="7 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">07</p>
+            <h3>WhatsApp <span>reminders</span></h3>
+            <p>Renewals, balances and money owed, in your wording. WhatsApp opens with the message typed in; you press send.</p>
+          </div>
+          <div class="panel-media media-wa">
+            <div class="wa">
+              <p class="wa-name"><span>N</span>Nimal Perera</p>
+              <p class="wa-msg">Hi Nimal, your membership at Demo Fitness ends on 31 Dec. See you at the desk to renew! 💪<small>18:04 ✓✓</small></p>
+              <p class="wa-msg wa-them">Thanks, will come tomorrow 👍<small>18:11</small></p>
+            </div>
+          </div>
+        </article>
+        <article class="panel" aria-roledescription="slide" aria-label="8 of 8">
+          <div class="panel-text">
+            <p class="panel-no" aria-hidden="true">08</p>
+            <h3>Reports <span>that add up</span></h3>
+            <p>The month at a glance against last month, payments by day, and the year as an Excel workbook for your accountant.</p>
+          </div>
+          <div class="panel-media">
+            <img src="assets/img/feature-dashboard-1200.webp" srcset="assets/img/feature-dashboard-680.webp 680w, assets/img/feature-dashboard-1200.webp 1200w" sizes="(max-width: 900px) 86vw, 760px" alt="The dashboard with income, members and charts" loading="lazy" width="1200" height="750">
+          </div>
+        </article>
+      </div>
+      <div class="wrap"><div class="features-progress" aria-hidden="true"><span></span></div></div>
+    </div>
+    </div>
+    <div class="wrap features-extras">
+      <p>Also included</p>
+      <ul class="extras">
+        <li>Excel workbook for your accountant</li>
+        <li>Receipts printed or sent on WhatsApp</li>
+        <li>The day’s summary to the owner’s WhatsApp</li>
+        <li>Birthdays on the calendar</li>
+        <li>Duplicate members found and merged</li>
+        <li>Your own plans, prices and messages</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Online: what being a web app means -->
+  <!-- Devices -->
+  <section class="section" id="ai">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <p class="eyebrow">AI <span class="soon">Coming soon</span></p>
+        <h2>Ask your gym anything. <span>An assistant built into Racked, and a way to connect the AI agent you already use.</span></h2>
+      </div>
+      <div class="ai-grid">
+        <article class="ai-card" data-rise>
+          <div class="ai-media">
+            <div class="chat">
+              <p class="chat-q">Who owes us more than Rs. 20,000?</p>
+              <div class="chat-a">
+                <p><strong>4 members owe Rs. 113,000 between them.</strong></p>
+                <ul>
+                  <li><span>Sahan Jayasinghe</span><b>Rs. 28,500</b></li>
+                  <li><span>Kasun Herath</span><b>Rs. 28,500</b></li>
+                  <li><span>Nadeesha Herath</span><b>Rs. 28,500</b></li>
+                  <li><span>Kasun Dissanayake</span><b>Rs. 27,500</b></li>
+                </ul>
+                <p class="chat-actions"><span>Send WhatsApp reminders</span><span>Open the list</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="card-copy">
+            <h3>Ask Racked</h3>
+            <p>Ask in plain words: who hasn’t come in for a month, how December compares with November, which classes are filling up. Answers come from your own records, and Racked can draft the WhatsApp message for you.</p>
+          </div>
+        </article>
+        <article class="ai-card" data-rise>
+          <div class="ai-media ai-mcp">
+            <div class="mcp">
+              <div class="mcp-row">
+                <span class="mcp-chip">Claude</span><span class="mcp-chip">ChatGPT</span><span class="mcp-chip">Your own agent</span>
+              </div>
+              <div class="mcp-link" aria-hidden="true"><i></i><em>MCP</em><i></i></div>
+              <div class="mcp-hub"><img src="assets/img/favicon.svg" alt="" width="28" height="28"><span>Racked</span></div>
+              <ul class="mcp-tools">
+                <li>find_member</li><li>money_owed</li><li>todays_checkins</li><li>monthly_figures</li><li>class_bookings</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-copy">
+            <h3>Bring your own AI agent</h3>
+            <p>Racked will speak MCP, the open standard AI assistants use to work with other apps. Connect Claude, ChatGPT or any MCP-ready agent with its own key. It sees only what you allow, and you can switch it off at any time.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="devices">
+    <div class="wrap">
+      <div class="dark" data-rise>
+        <div class="head head-dark">
+          <p class="eyebrow">Door &amp; phones</p>
+          <h2>Beyond the desk. <span>Any tablet becomes a check-in point. Instructors sell and run their classes from their own phones.</span></h2>
+        </div>
+        <div class="devices">
+          <article class="device">
+            <div class="tablet">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/video/door-poster.webp" width="1180" height="820" aria-label="A member checks in on the door tablet with their phone number">
+                <source data-src="assets/video/door.mp4" type="video/mp4">
+                <source data-src="assets/video/door.webm" type="video/webm">
+              </video>
+            </div>
+            <h3>The door tablet</h3>
+          </article>
+          <article class="device">
+            <div class="phone">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/video/phone-poster.webp" width="600" height="1298" aria-label="An instructor records a store sale on their phone">
+                <source data-src="assets/video/phone.mp4" type="video/mp4">
+                <source data-src="assets/video/phone.webm" type="video/webm">
+              </video>
+            </div>
+            <h3>The instructors’ phones</h3>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <!-- Tour -->
+  <section class="section section-tint" id="tour">
+    <div class="wrap">
+      <div class="head head-center" data-rise>
+        <p class="eyebrow">The one-minute tour</p>
+        <h2>A whole day, in under a minute.</h2>
+      </div>
+      <div class="frame tour" data-rise>
+        <video controls playsinline preload="none" poster="assets/video/walkthrough-poster.webp" width="1280" height="800">
+          <source data-src="assets/video/walkthrough.mp4" type="video/mp4">
+          <source data-src="assets/video/walkthrough.webm" type="video/webm">
+        </video>
+        <button class="tour-play" type="button" aria-label="Play the one-minute tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="head head-center" data-rise>
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple prices, in rupees. <span>Every plan has every feature. From one person running the whole studio to a team of 25.</span></h2>
+        <div class="billing" role="group" aria-label="Billing period">
+          <button type="button" class="is-on" data-billing="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" data-billing="yearly" aria-pressed="false">Yearly <em>2 months free</em></button>
+        </div>
+      </div>
+      <!-- Placeholder prices: change the amount, data-monthly / data-yearly (per month, paid yearly) and the "billed" texts. -->
+      <div class="plans" data-rise>
+        <article class="plan">
+          <h3>Solo</h3>
+          <p class="plan-for">Just you: one sign-in</p>
+          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="2,900" data-yearly="2,417">2,900</span> <small>/ month</small></p>
+          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 29,000 billed yearly">Billed monthly</p>
+          <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
+          <ul class="ticks"><li>For owners who run it all</li><li>Unlimited members</li><li>A door tablet for check-ins</li><li>WhatsApp and email support</li></ul>
+        </article>
+        <article class="plan">
+          <h3>Starter</h3>
+          <p class="plan-for">Up to 3 staff accounts</p>
+          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="4,900" data-yearly="4,083">4,900</span> <small>/ month</small></p>
+          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 49,000 billed yearly">Billed monthly</p>
+          <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
+          <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A video call to get you started</li><li>WhatsApp and email support</li></ul>
+        </article>
+        <article class="plan plan-hot">
+          <p class="plan-flag">Most popular</p>
+          <h3>Studio</h3>
+          <p class="plan-for">Up to 10 staff accounts</p>
+          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="7,900" data-yearly="6,583">7,900</span> <small>/ month</small></p>
+          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 79,000 billed yearly">Billed monthly</p>
+          <a class="btn btn-accent btn-block" data-demo href="#contact">Book a demo</a>
+          <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A staff training session</li><li>Priority WhatsApp support</li></ul>
+        </article>
+        <article class="plan">
+          <h3>Pro</h3>
+          <p class="plan-for">Up to 25 staff accounts</p>
+          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="12,900" data-yearly="10,750">12,900</span> <small>/ month</small></p>
+          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 129,000 billed yearly">Billed monthly</p>
+          <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
+          <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>On-site set-up and training</li><li>Priority support, 7 days</li></ul>
+        </article>
+      </div>
+      <p class="note">Every plan starts with a free one-month trial. Free set-up, and your staff invited for you.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-tint" id="faq">
+    <div class="wrap faq">
+      <div class="head" data-rise>
+        <p class="eyebrow">Questions</p>
+        <h2>Straight answers.</h2>
+      </div>
+      <div class="faq-list" data-rise>
+        <details><summary>We run Zumba or HIIT classes, not a gym. Is it for us?</summary><p>Yes. Racked works for any fitness business whose members pay for a plan: gyms, Zumba and dance studios, HIIT and bootcamp classes, yoga and Pilates studios, martial arts schools and personal training studios. Set your own plans and prices, keep your class timetable, see who’s booked, and let instructors tick attendance from their phones.</p></details>
+        <details><summary>Do I need to install anything?</summary><p>No. Racked runs in a web browser such as Chrome, Edge or Safari, on the desk PC or laptop, a tablet and phones. There are no updates to install: new features simply appear.</p></details>
+        <details><summary>How do my staff get access?</summary><p>Tell us who’s on your team. Each person gets an email invitation, chooses their own password and gets a role: owner, manager, front desk or trainer. Trainers also get the phone page.</p></details>
+        <details><summary>Does it need the internet?</summary><p>Yes. Your records are kept online so the desk, the door tablet and your staff’s phones always agree. Mobile data is enough, so a phone hotspot works as a backup. If the connection drops in the middle of a payment or check-in, Racked won’t record it twice.</p></details>
+        <details><summary>Is there an app for members?</summary><p>Not yet. Members check in on the door tablet with their phone number, and you reach them on WhatsApp.</p></details>
+        <details><summary>What if we pay you late?</summary><p>Racked shows a reminder a week before your plan ends. From the 8th day after, it becomes read-only: you can still look things up, print and export, and the door tablet and phone page keep working. Pay, and everything is back straight away.</p></details>
+        <details><summary>When is the AI coming, and is our data safe with it?</summary><p>Ask Racked and AI agent connections are on the way; ask us on WhatsApp if you’d like to try them early. When they arrive they’ll be switched off until the owner turns them on, an agent will see only what its key allows, and your members’ details won’t be used to train AI models.</p></details>
+        <details><summary>Who owns our data?</summary><p>You do. The owner can download every record in one file from Settings at any time, even while read-only.</p></details>
+        <details><summary>We have more than one branch.</summary><p>Each branch is its own gym in Racked, with its own members and figures. Staff who work at several can use one sign-in and switch between them. Members shared across branches aren’t available yet, so talk to us about your set-up.</p></details>
+        <details><summary>Can trainers see our income?</summary><p>No. Trainers see their own personal training clients and today’s classes, and can sell from the store without seeing cost prices.</p></details>
+        <details><summary>How do we pay for Racked?</summary><p>Your first month is a free trial. After that, monthly or yearly, by bank transfer. Racked shows a reminder in the app as your plan’s end date gets close.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta" data-rise>
+        <div>
+          <h2>See Racked with your own plans and prices.</h2>
+          <p>A 20-minute demo, set up the way your staff would use it. Then try Racked free for a month.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-white" data-demo href="#contact">Book a free demo</a>
+          <a class="cta-mail" data-email-link href="#contact">Or send us an email</a>
+          <p class="cta-missing" data-contact-missing hidden>Contact details are on their way. Check back soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="brand" href="#top"><img src="assets/img/favicon.svg" alt="" width="24" height="24"><span>Racked</span></a>
+    <p>© <span data-year>2026</span> Racked</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Racked brand</title>
+<link rel="icon" href="racked-icon.svg">
+<style>
+  @font-face { font-family: "Archivo"; src: url(../assets/fonts/archivo-variable.woff2) format("woff2"); font-weight: 100 900; }
+  body { margin: 0; padding: 40px; font-family: Archivo, system-ui, sans-serif; background: #f6f5f2; color: #16181d; }
+  h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+  h2 { margin: 0 0 14px; font-size: 16px; }
+  p { color: #6b7079; margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid #e7e5e0; border-radius: 16px; padding: 22px; }
+  .card.dark { background: #16181d; color: #fff; border-color: #16181d; }
+  .card.orange { background: #ff6b1a; color: #fff; border-color: #ff6b1a; }
+  .card img { display: block; max-width: 100%; }
+  .card a { color: inherit; font-size: 13px; opacity: .7; }
+  .row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+  .circle { width: 120px; height: 120px; border-radius: 50%; }
+  .swatches { display: flex; gap: 12px; }
+  .sw { width: 120px; border-radius: 12px; overflow: hidden; border: 1px solid #e7e5e0; font-size: 13px; }
+  .sw i { display: block; height: 64px; }
+  .sw span { display: block; padding: 8px 10px; background: #fff; }
+  .wide { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<h1>Racked brand</h1>
+<p>The logo files. Made by <code>make.py</code> and <code>png.mjs</code> in this folder; edit those, not the files.</p>
+<div class="grid">
+  <div class="card"><h2>Logo</h2><div class="row"><img src="racked-logo.svg" width="300" alt=""></div><a href="racked-logo.svg">SVG</a> · <a href="racked-logo-1600.png">PNG</a></div>
+  <div class="card dark"><h2>Logo on dark</h2><div class="row"><img src="racked-logo-white.svg" width="300" alt=""></div><a href="racked-logo-white.svg">SVG</a> · <a href="racked-logo-white-1600.png">PNG</a></div>
+  <div class="card"><h2>Icon</h2><div class="row"><img src="racked-icon.svg" width="120" alt=""><img src="racked-icon.svg" width="48" alt=""><img src="racked-icon.svg" width="32" alt=""><img src="racked-icon.svg" width="16" alt=""></div><a href="racked-icon.svg">SVG</a> · <a href="racked-icon-1024.png">PNG 1024</a></div>
+  <div class="card"><h2>Profile picture (Instagram, Facebook)</h2><div class="row"><img class="circle" src="racked-profile-1080.png" alt=""><img class="circle" style="width:40px;height:40px" src="racked-profile-1080.png" alt=""></div><a href="racked-profile-1080.png">PNG 1080</a></div>
+  <div class="card"><h2>Mark alone</h2><div class="row"><img src="racked-mark-orange.svg" width="90" alt=""><img src="racked-mark-ink.svg" width="90" alt=""></div><a href="racked-mark-orange.svg">orange</a> · <a href="racked-mark-ink.svg">ink</a> · <a href="racked-mark-white.svg">white</a></div>
+  <div class="card orange"><h2>On orange</h2><div class="row"><img src="racked-mark-white.svg" width="90" alt=""><img src="racked-wordmark-white.svg" width="180" alt=""></div><a href="racked-wordmark-ink.svg">name, ink</a> · <a href="racked-wordmark-white.svg">name, white</a></div>
+  <div class="card wide"><h2>Facebook cover</h2><img src="racked-facebook-cover.png" width="820" alt=""><a href="racked-facebook-cover.png">PNG 1640 × 624</a></div>
+  <div class="card wide"><h2>Colours</h2><div class="swatches"><div class="sw"><i style="background:#ff6b1a"></i><span>Orange #ff6b1a</span></div><div class="sw"><i style="background:#16181d"></i><span>Ink #16181d</span></div><div class="sw"><i style="background:#fff"></i><span>White #ffffff</span></div></div><p style="margin:14px 0 0">Type: Archivo, weight 760 for the name.</p></div>
+</div>
+</body>
+</html>
