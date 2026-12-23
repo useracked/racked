@@ -95,17 +95,35 @@
     }))
   }
 
-  // ---- Monthly or yearly prices. ----
-  const billing = $$('[data-billing]')
-  billing.forEach((b) =>
-    b.addEventListener('click', () => {
-      billing.forEach((x) => {
-        x.classList.toggle('is-on', x === b)
-        x.setAttribute('aria-pressed', String(x === b))
-      })
-      $$('.amount, .billed').forEach((el) => (el.textContent = el.dataset[b.dataset.billing]))
+  // ---- Prices: monthly or yearly, in rupees, dollars, pounds or euros. ----
+  // Monthly prices per plan. Yearly is ten months' price (two months free).
+  // Change the figures here; the page's rupee text only shows before this runs.
+  const PRICES = {
+    LKR: { symbol: 'Rs. ', solo: 2900, starter: 4900, studio: 7900, pro: 12900 },
+    USD: { symbol: '$', solo: 12, starter: 19, studio: 29, pro: 49 },
+    GBP: { symbol: '£', solo: 9, starter: 15, studio: 23, pro: 39 },
+    EUR: { symbol: '€', solo: 11, starter: 18, studio: 27, pro: 45 }
+  }
+  // A first guess from the visitor's time zone; the switch changes it.
+  const zone = (Intl.DateTimeFormat().resolvedOptions().timeZone || '')
+  let currency = zone === 'Asia/Colombo' ? 'LKR' : zone === 'Europe/London' ? 'GBP' : zone.startsWith('Europe/') ? 'EUR' : 'USD'
+  let period = 'monthly'
+  const money = (n) => n.toLocaleString('en-US')
+  const renderPrices = () => {
+    const table = PRICES[currency]
+    $$('[data-plan]').forEach((plan) => {
+      const monthly = table[plan.dataset.plan]
+      const yearly = monthly * 10
+      $('.cur', plan).textContent = table.symbol.trim()
+      $('.amount', plan).textContent = money(period === 'yearly' ? Math.round(yearly / 12) : monthly)
+      $('.billed', plan).textContent = period === 'yearly' ? `${table.symbol}${money(yearly)} billed yearly` : 'Billed monthly'
     })
-  )
+    $$('[data-billing]').forEach((x) => { x.classList.toggle('is-on', x.dataset.billing === period); x.setAttribute('aria-pressed', String(x.dataset.billing === period)) })
+    $$('[data-currency]').forEach((x) => { x.classList.toggle('is-on', x.dataset.currency === currency); x.setAttribute('aria-pressed', String(x.dataset.currency === currency)) })
+  }
+  $$('[data-billing]').forEach((b) => b.addEventListener('click', () => { period = b.dataset.billing; renderPrices() }))
+  $$('[data-currency]').forEach((b) => b.addEventListener('click', () => { currency = b.dataset.currency; renderPrices() }))
+  if ($('[data-plan]')) renderPrices()
 
   // ---- A day at the desk: tabs swap the screenshot. While the section is on screen
   //      they move on by themselves every few seconds, until someone picks one. ----

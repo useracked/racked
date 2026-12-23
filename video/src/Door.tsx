@@ -88,7 +88,7 @@ export function DoorClip() {
           <div style={{ position: 'absolute', left: CARD.left, top: 300, width: CARD.width, background: C.white, borderRadius: 18, padding: 32, boxSizing: 'border-box', transform: `scale(${0.96 + 0.04 * enterName})`, opacity: enterName }}>
             <div style={{ fontSize: 25, fontWeight: 700 }}>Tap your name</div>
             <div style={{ marginTop: 20, height: 80, borderRadius: 8, border: `1px solid ${C.border}`, display: 'grid', placeItems: 'center', fontSize: 28, fontWeight: 600, background: frame >= NAME_AT && frame < NAME_AT + 6 ? '#e7f0ff' : C.white }}>
-              Kasun H.
+              Liam M.
             </div>
             <div style={{ marginTop: 22, textAlign: 'center', fontSize: 17, fontWeight: 600, color: '#343a40' }}>Not me – start again</div>
           </div>
@@ -102,7 +102,7 @@ export function DoorClip() {
                 <path d="M9 12l2 2l4 -4" strokeDasharray="10" strokeDashoffset={10 * (1 - ease(frame, [WELCOME_AT + 6, WELCOME_AT + 20]))} />
               </svg>
             </div>
-            <div style={{ fontSize: 40, fontWeight: 700, marginTop: 26 }}>Welcome, Kasun!</div>
+            <div style={{ fontSize: 40, fontWeight: 700, marginTop: 26 }}>Welcome, Liam!</div>
             <div style={{ fontSize: 22, color: C.dimmed, marginTop: 14 }}>Active until 11 Jun 2027</div>
             <div style={{ margin: '30px auto 0', width: 140, height: 58, borderRadius: 8, background: '#e7f5ff', color: '#1c7ed6', display: 'grid', placeItems: 'center', fontSize: 21, fontWeight: 600 }}>Done</div>
           </div>

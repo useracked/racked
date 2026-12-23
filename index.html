@@ -78,7 +78,7 @@
               <source data-src="assets/video/hero.webm" type="video/webm">
             </video>
           </div>
-          <div class="float f1 glass glass-dark" aria-hidden="true"><span class="float-ico">✓</span><span><b>Nimal Perera checked in</b><small>6:42 am · Annual membership</small></span></div>
+          <div class="float f1 glass glass-dark" aria-hidden="true"><span class="float-ico">✓</span><span><b>James Smith checked in</b><small>6:42 am · Annual membership</small></span></div>
           <div class="float f2 glass glass-dark" aria-hidden="true"><span class="float-ico float-pay">Rs</span><span><b>Rs. 28,500 received</b><small>Cash · receipt 1042</small></span></div>
           <div class="float f3 glass glass-dark" aria-hidden="true"><span class="float-ico float-wa">✆</span><span><b>Renewal reminder sent</b><small>WhatsApp · 3 more due this week</small></span></div>
         </div>
@@ -240,8 +240,8 @@
           </div>
           <div class="panel-media media-wa">
             <div class="wa">
-              <p class="wa-name"><span>N</span>Nimal Perera</p>
-              <p class="wa-msg">Hi Nimal, your membership at Demo Fitness ends on 31 Dec. See you at the desk to renew! 💪<small>18:04 ✓✓</small></p>
+              <p class="wa-name"><span>J</span>James Smith</p>
+              <p class="wa-msg">Hi James, your membership at Demo Fitness ends on 31 Dec. See you at the desk to renew! 💪<small>18:04 ✓✓</small></p>
               <p class="wa-msg wa-them">Thanks, will come tomorrow 👍<small>18:11</small></p>
             </div>
           </div>
@@ -289,10 +289,10 @@
               <div class="chat-a glass glass-light">
                 <p><strong>4 members owe Rs. 113,000 between them.</strong></p>
                 <ul>
-                  <li><span>Sahan Jayasinghe</span><b>Rs. 28,500</b></li>
-                  <li><span>Kasun Herath</span><b>Rs. 28,500</b></li>
-                  <li><span>Nadeesha Herath</span><b>Rs. 28,500</b></li>
-                  <li><span>Kasun Dissanayake</span><b>Rs. 27,500</b></li>
+                  <li><span>Leo Taylor</span><b>Rs. 28,500</b></li>
+                  <li><span>Liam Miller</span><b>Rs. 28,500</b></li>
+                  <li><span>Emma Miller</span><b>Rs. 28,500</b></li>
+                  <li><span>Liam Clarke</span><b>Rs. 27,500</b></li>
                 </ul>
                 <p class="chat-actions"><span>Send WhatsApp reminders</span><span>Open the list</span></p>
               </div>
@@ -380,44 +380,52 @@
     <div class="wrap">
       <div class="head head-center" data-rise>
         <p class="eyebrow">Pricing</p>
-        <h2>Simple prices, in rupees. <span>Every plan has every feature. From one person running the whole studio to a team of 25.</span></h2>
-        <div class="billing glass glass-light" role="group" aria-label="Billing period">
-          <button type="button" class="is-on" data-billing="monthly" aria-pressed="true">Monthly</button>
-          <button type="button" data-billing="yearly" aria-pressed="false">Yearly <em>2 months free</em></button>
+        <h2>Simple prices, in your currency. <span>Every plan has every feature. From one person running the whole studio to a team of 25.</span></h2>
+        <div class="price-switches">
+          <div class="billing glass glass-light" role="group" aria-label="Billing period">
+            <button type="button" class="is-on" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" data-billing="yearly" aria-pressed="false">Yearly <em>2 months free</em></button>
+          </div>
+          <div class="billing currency glass glass-light" role="group" aria-label="Currency">
+            <button type="button" class="is-on" data-currency="LKR" aria-pressed="true">LKR</button>
+            <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+            <button type="button" data-currency="GBP" aria-pressed="false">GBP</button>
+            <button type="button" data-currency="EUR" aria-pressed="false">EUR</button>
+          </div>
         </div>
       </div>
-      <!-- Placeholder prices: change the amount, data-monthly / data-yearly (per month, paid yearly) and the "billed" texts. -->
+      <!-- Prices live in js/site.js (PRICES); the rupee figures here show before the script runs. -->
       <div class="plans" data-rise>
-        <article class="plan">
+        <article data-plan="solo" class="plan">
           <h3>Solo</h3>
           <p class="plan-for">Just you: one sign-in</p>
-          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="2,900" data-yearly="2,417">2,900</span> <small>/ month</small></p>
-          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 29,000 billed yearly">Billed monthly</p>
+          <p class="price"><small class="cur">Rs.</small> <span class="amount">2,900</span> <small>/ month</small></p>
+          <p class="billed">Billed monthly</p>
           <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>For owners who run it all</li><li>Unlimited members</li><li>A door tablet for check-ins</li><li>WhatsApp and email support</li></ul>
         </article>
-        <article class="plan">
+        <article data-plan="starter" class="plan">
           <h3>Starter</h3>
           <p class="plan-for">Up to 3 staff accounts</p>
-          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="4,900" data-yearly="4,083">4,900</span> <small>/ month</small></p>
-          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 49,000 billed yearly">Billed monthly</p>
+          <p class="price"><small class="cur">Rs.</small> <span class="amount">4,900</span> <small>/ month</small></p>
+          <p class="billed">Billed monthly</p>
           <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A video call to get you started</li><li>WhatsApp and email support</li></ul>
         </article>
-        <article class="plan plan-hot stage-dark">
+        <article data-plan="studio" class="plan plan-hot stage-dark">
           <p class="plan-flag glass glass-dark">Most popular</p>
           <h3>Studio</h3>
           <p class="plan-for">Up to 10 staff accounts</p>
-          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="7,900" data-yearly="6,583">7,900</span> <small>/ month</small></p>
-          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 79,000 billed yearly">Billed monthly</p>
+          <p class="price"><small class="cur">Rs.</small> <span class="amount">7,900</span> <small>/ month</small></p>
+          <p class="billed">Billed monthly</p>
           <a class="btn btn-white btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>A staff training session</li><li>Priority WhatsApp support</li></ul>
         </article>
-        <article class="plan">
+        <article data-plan="pro" class="plan">
           <h3>Pro</h3>
           <p class="plan-for">Up to 25 staff accounts</p>
-          <p class="price"><small>Rs.</small> <span class="amount" data-monthly="12,900" data-yearly="10,750">12,900</span> <small>/ month</small></p>
-          <p class="billed" data-monthly="Billed monthly" data-yearly="Rs. 129,000 billed yearly">Billed monthly</p>
+          <p class="price"><small class="cur">Rs.</small> <span class="amount">12,900</span> <small>/ month</small></p>
+          <p class="billed">Billed monthly</p>
           <a class="btn btn-light btn-block" data-demo href="#contact">Book a demo</a>
           <ul class="ticks"><li>Unlimited members</li><li>Door tablets and phone page</li><li>On-site set-up and training</li><li>Priority support, 7 days</li></ul>
         </article>

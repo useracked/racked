@@ -28,7 +28,7 @@ export const CHECK_IN_FRAMES = 150
 export function CheckInScene() {
   const frame = useCurrentFrame()
   const { fps } = useVideoConfig()
-  const typed = 'Kasun H'.slice(0, Math.max(0, Math.floor((frame - 42) / 4)))
+  const typed = 'Liam M'.slice(0, Math.max(0, Math.floor((frame - 42) / 4)))
   const showList = frame >= 66 && frame < 94
   const added = frame >= 94
   const push = spring({ frame: frame - 94, fps, config: { damping: 20, stiffness: 140 } })
@@ -63,7 +63,7 @@ export function CheckInScene() {
             }}
           >
             <div style={{ position: 'absolute', top: 16, left: 10 }}>10:04 AM</div>
-            <div style={{ position: 'absolute', top: 16, left: 169, color: LINK }}>Kasun Herath</div>
+            <div style={{ position: 'absolute', top: 16, left: 169, color: LINK }}>Liam Miller</div>
             <div style={{ position: 'absolute', top: 15, left: 505 }}>
               <Badge>ACTIVE</Badge>
             </div>
@@ -99,14 +99,14 @@ export function CheckInScene() {
         >
           <div style={{ padding: '10px 12px', borderRadius: 6, background: frame >= 80 ? '#edf2ff' : 'transparent', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <div>
-              <div style={{ fontSize: 15, fontWeight: 600 }}>Kasun Herath</div>
+              <div style={{ fontSize: 15, fontWeight: 600 }}>Liam Miller</div>
               <div style={{ fontSize: 13, color: C.dimmed }}>070 000 1062 · Annual</div>
             </div>
             <Badge>ACTIVE</Badge>
           </div>
           <div style={{ padding: '10px 12px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <div>
-              <div style={{ fontSize: 15, fontWeight: 600 }}>Kasun Herath</div>
+              <div style={{ fontSize: 15, fontWeight: 600 }}>Liam Miller</div>
               <div style={{ fontSize: 13, color: C.dimmed }}>070 000 1126 · Six Months</div>
             </div>
             <Badge bg="#ffe8cc" color="#e8590c">ENDS SOON</Badge>
@@ -124,7 +124,7 @@ export function CheckInScene() {
         ]}
         clicks={[36, 90]}
       />
-      <Toast text="Kasun Herath checked in · active until 11 Jun 2027" from={98} until={148} width={440} x={1440 - 72 - 440} y={900 - 60 - 60} />
+      <Toast text="Liam Miller checked in · active until 11 Jun 2027" from={98} until={148} width={440} x={1440 - 72 - 440} y={900 - 60 - 60} />
     </SceneShell>
   )
 }
@@ -171,11 +171,11 @@ export function OwedScene() {
           }}
         >
           <div style={{ color: '#e9edef', fontSize: 14, fontWeight: 600, marginBottom: 10, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ width: 28, height: 28, borderRadius: 14, background: '#25d366', display: 'grid', placeItems: 'center', color: '#fff', fontSize: 14 }}>S</span>
-            Sanduni Wijesinghe
+            <span style={{ width: 28, height: 28, borderRadius: 14, background: '#25d366', display: 'grid', placeItems: 'center', color: "#fff", fontSize: 14 }}>L</span>
+            Leo Taylor
           </div>
           <div style={{ background: '#005c4b', color: '#e9edef', fontSize: 15, lineHeight: 1.45, padding: '10px 12px', borderRadius: '10px 10px 2px 10px', marginLeft: 40 }}>
-            Hi Sanduni, a friendly reminder from Demo Fitness: Rs. 28,500 is still due for your Annual membership. Thank you!
+            Hi Leo, a friendly reminder from Demo Fitness: Rs. 28,500 is still due for your Annual membership. Thank you!
             <div style={{ textAlign: 'right', fontSize: 11.5, color: '#8fb3aa', marginTop: 4 }}>10:12 ✓✓</div>
           </div>
         </div>
@@ -202,7 +202,7 @@ export function OwedScene() {
           }}
         >
           <span style={{ width: 30, height: 30, borderRadius: 15, background: C.green, color: C.white, display: 'grid', placeItems: 'center' }}>✓</span>
-          Sanduni Wijesinghe paid Rs. 28,500 in full · Receipt R-00341
+          Leo Taylor paid Rs. 28,500 in full · Receipt R-00341
         </div>
       )}
       {/* The total falls */}
@@ -230,7 +230,7 @@ export function OwedScene() {
             }}
           >
             <div style={{ fontSize: 19, fontWeight: 700 }}>Take payment</div>
-            <div style={{ fontSize: 14, color: C.dimmed, marginTop: 4 }}>Sanduni Wijesinghe · Annual membership</div>
+            <div style={{ fontSize: 14, color: C.dimmed, marginTop: 4 }}>Leo Taylor · Annual membership</div>
             <div style={{ fontSize: 14, fontWeight: 600, marginTop: 18 }}>Amount</div>
             <div style={{ border: `1px solid ${C.border}`, borderRadius: 6, padding: '9px 12px', fontSize: 16, marginTop: 6 }}>Rs. 28,500</div>
             <div style={{ display: 'flex', gap: 6, marginTop: 14, background: '#f1f3f5', borderRadius: 8, padding: 4 }}>
