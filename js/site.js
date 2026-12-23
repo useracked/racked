@@ -95,18 +95,16 @@
     }))
   }
 
-  // ---- Prices: monthly or yearly, in rupees, dollars, pounds or euros. ----
+  // ---- Prices: monthly or yearly, in rupees or dollars. ----
   // Monthly prices per plan. Yearly is ten months' price (two months free).
   // Change the figures here; the page's rupee text only shows before this runs.
   const PRICES = {
     LKR: { symbol: 'Rs. ', solo: 2900, starter: 4900, studio: 7900, pro: 12900 },
-    USD: { symbol: '$', solo: 12, starter: 19, studio: 29, pro: 49 },
-    GBP: { symbol: '£', solo: 9, starter: 15, studio: 23, pro: 39 },
-    EUR: { symbol: '€', solo: 11, starter: 18, studio: 27, pro: 45 }
+    USD: { symbol: '$', solo: 12, starter: 19, studio: 29, pro: 49 }
   }
-  // A first guess from the visitor's time zone; the switch changes it.
+  // Rupees in Sri Lanka, dollars elsewhere (a guess from the time zone); the switch changes it.
   const zone = (Intl.DateTimeFormat().resolvedOptions().timeZone || '')
-  let currency = zone === 'Asia/Colombo' ? 'LKR' : zone === 'Europe/London' ? 'GBP' : zone.startsWith('Europe/') ? 'EUR' : 'USD'
+  let currency = zone === 'Asia/Colombo' ? 'LKR' : 'USD'
   let period = 'monthly'
   const money = (n) => n.toLocaleString('en-US')
   const renderPrices = () => {
