@@ -68,7 +68,7 @@
           </ul>
           <div class="actions">
             <a class="btn btn-white" data-demo href="#contact">Book a free demo</a>
-            <a class="btn btn-glass glass" href="#tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the 1-minute tour</a>
+            <a class="btn btn-glass glass" href="#tour" data-open-tour><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the 1-minute tour</a>
           </div>
         </div>
         <div class="hero-media">
@@ -357,20 +357,21 @@
     </div>
   </section>
 
-  <!-- Tour -->
-  <section class="section section-tint" id="tour">
+  <!-- Tour: folded away; it opens here, or from the hero's button -->
+  <section class="tour-section" id="tour">
     <div class="wrap">
-      <div class="head head-center" data-rise>
-        <p class="eyebrow">The one-minute tour</p>
-        <h2>A whole day, in under a minute.</h2>
-      </div>
-      <div class="frame tour" data-rise>
-        <video controls playsinline preload="none" poster="assets/video/walkthrough-poster.webp" width="1280" height="800">
-          <source data-src="assets/video/walkthrough.mp4" type="video/mp4">
-          <source data-src="assets/video/walkthrough.webm" type="video/webm">
-        </video>
-        <button class="tour-play glass glass-dark" type="button" aria-label="Play the one-minute tour"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg></button>
-      </div>
+      <details class="tour-box" data-tour>
+        <summary>
+          <span class="tour-sum-play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 3.5v9l7-4.5z"/></svg></span>
+          <span class="tour-sum-text"><b>Watch the 1-minute tour</b><small>A whole day at the desk, in under a minute.</small></span>
+        </summary>
+        <div class="frame tour">
+          <video controls playsinline preload="none" poster="assets/video/walkthrough-poster.webp" width="1280" height="800">
+            <source data-src="assets/video/walkthrough.mp4" type="video/mp4">
+            <source data-src="assets/video/walkthrough.webm" type="video/webm">
+          </video>
+        </div>
+      </details>
     </div>
   </section>
 

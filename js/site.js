@@ -81,16 +81,18 @@
     $$('video[data-autoplay]').forEach((v) => players.observe(v))
   }
 
-  // ---- The tour plays on request. ----
-  const tour = $('.tour')
-  if (tour) {
-    const video = $('video', tour)
-    $('.tour-play', tour).addEventListener('click', () => {
-      load(video)
-      tour.classList.add('is-playing')
-      video.play().catch(() => {})
+  // ---- The tour is folded away: opening it (or the hero's button) plays it. ----
+  const tourBox = $('[data-tour]')
+  if (tourBox) {
+    const video = $('video', tourBox)
+    tourBox.addEventListener('toggle', () => {
+      if (tourBox.open) { load(video); video.play().catch(() => {}) } else video.pause()
     })
-    video.addEventListener('play', () => tour.classList.add('is-playing'))
+    $$('[data-open-tour]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault()
+      tourBox.open = true
+      tourBox.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' })
+    }))
   }
 
   // ---- Monthly or yearly prices. ----
